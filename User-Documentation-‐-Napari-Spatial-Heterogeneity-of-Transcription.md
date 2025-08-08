@@ -111,6 +111,9 @@ The measurements are:
  * ``image``: The name of the image
  * ``folder``: The folder containing the image
 
+The ``Convex Hull``, ``Delaunay`` and ``Voronoi`` buttons, will display the convex hull and the delaunay and voronoi tessellations of the points in the nucleus with the selected label.
+
+<img width="426" height="509" alt="image" src="https://github.com/user-attachments/assets/a45e3e6f-ad19-4a58-b119-f5fe20b66710" />
 
 
 
