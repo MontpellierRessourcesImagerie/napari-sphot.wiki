@@ -79,5 +79,38 @@ Note that, if the decomposition has found dense regions and decomposed them, the
 
 <img width="849" height="453" alt="image" src="https://github.com/user-attachments/assets/1442850b-43c4-448f-a450-7e0360771435" />
 
- 
+### Measurements 
+
+The ``Measure``-button will measure a number of features of the spot-distributions per nucleus and display the results in a table.
+
+<img width="920" height="148" alt="image" src="https://github.com/user-attachments/assets/14e92e43-b9b4-4b27-9ecb-cb4538142d63" />
+
+The measurements are:
+
+ * ``label``: The number of the label of the nucleus measured
+ * ``nucleus_volume``: The volume of the nucleus
+ * ``spots``: The number of spots within the nucleus
+ * ``min_nn_dist``: The minimum nearest neighbor distance
+ * ``mean_nn_dist``: The average nearest neighbor distance
+ * ``std_dev_nn_dist``: The standard deviation of the mean nearest neighbor distances within the nucleus
+ * ``median_nn_dist``: The median of the nearest neighbor distances within the nucleus
+ * ``max_nn_dist``: The maximum nearest neighbor distance within the nucleus
+ * ``hull_volume``: The volume of the convex-hull of the points within the nucleus
+ * ``hull_area``: The surface area of the convex-hull of the points within the nucleus
+ * ``hull_vertices``: The number of vertices of the convex-hull. The vertices are the points that are connected by tetrahedrons to form the hull.
+ * ``hull_simplices``: The number of tetrahedrons forming the hull. 
+ * ``bb_depth``: The diameter of the bounding box of the points along the z-axis
+ * ``bb_height``: The diameter of the bounding box of the points along the y-axis
+ * ``bb_width``: The diameter of the bounding box of the points along the x-axis
+ * ``min_delaunay_vol``: The minimum volume of the cells formed by the Delaunay tessellation
+ * ``mean_delaunay_vol``: The average volume of the cells formed by the Delaunay tessellation
+ * ``std_dev_delaunay_vol``: The standard deviation of the volumes of the cells formed by the Delaunay tessellation
+ * ``median_delaunay_vol``: The median value of the volumes of the cells formed by the Delaunay tessellation
+ * ``max_delaunay_vol``: The maximum value of the volumes of the cells formed by the Delaunay tessellation
+ * ``base unit``: The base unit of the measurements
+ * ``image``: The name of the image
+ * ``folder``: The folder containing the image
+
+
+
 
