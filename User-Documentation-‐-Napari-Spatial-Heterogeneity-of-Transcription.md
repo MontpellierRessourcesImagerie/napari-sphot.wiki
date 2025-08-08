@@ -115,5 +115,15 @@ The ``Convex Hull``, ``Delaunay`` and ``Voronoi`` buttons, will display the conv
 
 <img width="426" height="509" alt="image" src="https://github.com/user-attachments/assets/a45e3e6f-ad19-4a58-b119-f5fe20b66710" />
 
+### Cross-Correlation and Auto-Correlation
+
+In this section of the tool you can crop spot images by the bounding box of a nucleus and calculate the cross-correlation between the cropped images. Select a label-layer, a spots-image and the label for which you want to crop the spots-image. Press the ``Crop``-button. A layer with the cropped image will be added. To calculate the correlation, select the two (cropped) input images in the fields ``Image A`` and ``Image B``. Image A will be padded and the correlation between the two images will be computed. You can choose between a number of padding modes. To calculate the auto-correlation of an image, select the same cropped image as ``Image A`` and ``Image B``. 
+
+<img width="362" height="247" alt="image" src="https://github.com/user-attachments/assets/16320474-c0b2-4e5c-ab77-479e35442b2a" />
+
+
+An image showing the correlation will be displayed. A plot showing the average correlation by radius, of the correlation in a sphere with the given radius, is also displayed. The correlation is the normalized cross correlation (ncc) with values between -1 and 1.
+
+<img width="611" height="452" alt="image" src="https://github.com/user-attachments/assets/3b7c68a4-5f8e-4e4f-88aa-35e9cdaf736a" />
 
 
