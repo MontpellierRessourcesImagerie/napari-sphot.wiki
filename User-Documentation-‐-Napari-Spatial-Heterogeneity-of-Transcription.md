@@ -46,3 +46,28 @@ The segmentation options are:
 If you select the ``Labels`` layer and hoover the mouse pointer over a label in the image, you can see its number in the lower left corner of the viewer window. Enter the numbers of the labels you want to keep into the ``Keep labels``-input-field and press the `Keep labels`-button. You obtain a new layer containing only the selected labels.
 
 <img width="1343" height="891" alt="image" src="https://github.com/user-attachments/assets/3e590a7d-9ff4-490b-a254-7dd131ae2ca5" />
+
+### Spot Detection
+
+For the spot detection the [Big-FISH](https://big-fish.readthedocs.io/en/stable/#big-fish)-software is used. Depending on your image, it can be useful to first do a background subtraction. The background subtraction subtracts a blurred variant of the image from the original image. You need to provide the sigma in xy and z for the Gaussian-filter. Select the spot-layer and press the ``Subtract Background``-button. You will obtain a new layer in which the background is removed.
+
+<img width="662" height="362" alt="image" src="https://github.com/user-attachments/assets/af77126a-5615-414a-8e39-ecbec9aa1af6" />
+
+You need to set the options for the spot detection. Press the options-button next to the ``Detect Spots``-button.
+
+<img width="369" height="332" alt="image" src="https://github.com/user-attachments/assets/6f071ff1-59b7-4af3-88c5-5e34bdaafcaa" />
+
+ * ``Threshold``: A threshold to discriminate relevant spots from noisy blobs
+ * ``Radius xy``: The radius of the spots in the xy-plane
+ * ``Radius z``: The radius of the spots in z
+ * ``Remove Duplicates``: Remove potential duplicate coordinates for the same spots (possibly slow)
+ * ``Decompose Dense``: If selected an average spot is computed and dense regions are divided into multiple spots, by fitting the maximum spots as often as possible.
+ * ``Alpha, Beta and Gamma``: [Parameters for the decomposition](https://big-fish.readthedocs.io/en/stable/detection/dense.html#bigfish.detection.decompose_dense).
+ * ``Display Avg. Spot``: If selected an image of the average spot will displayed.
+ 
+Select the spots-layer and press the ``Detect Spots``-button. A "points"-layer indicating the detected spots will be added to the layers-list. By selecting the points layer and pressing ctrl+a to select all points, you can change the way point are displayed, especially their size. Press ctrl+a again to deselect the points.
+
+<img width="907" height="540" alt="image" src="https://github.com/user-attachments/assets/da25c2f8-333e-4881-900c-ef4ed93274d9" />
+
+
+
