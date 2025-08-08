@@ -69,5 +69,15 @@ Select the spots-layer and press the ``Detect Spots``-button. A "points"-layer i
 
 <img width="907" height="540" alt="image" src="https://github.com/user-attachments/assets/da25c2f8-333e-4881-900c-ef4ed93274d9" />
 
+### Spatial Statistics
 
+This section of the plugin allow to calculate different distance distributions and to compare them with those of random points within a nucleus. Select the points and the labels layer and enter the number of the layer for which you want to calculate one of the functions.
+
+The F-Function is the so called empty-space function. The distances are calculated from random points in the background to their nearest neighbor in the spots population. The G-Function uses nearest neighbor distances between spots. And the H-Function uses all distances between spots. If the f-function of the spots is below the envelope of from the random distribution, the spots are clustered. The same holds if the function is above the envelope for the G- and H-Functions.
+
+Note that, if the decomposition has found dense regions and decomposed them, the spot population will be clustered.
+
+<img width="849" height="453" alt="image" src="https://github.com/user-attachments/assets/1442850b-43c4-448f-a450-7e0360771435" />
+
+ 
 
