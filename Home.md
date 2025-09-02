@@ -5,8 +5,6 @@ The plugin allows to segment nuclei and detect spots in images and to analyze th
 
 # Usage
 
-** Attention: For now the images must be isotropic, i.e. the voxel size must be the same in all dimensions **
-
 ## Pre-Processing with FIJI
 
 Split the channels of the image and save them to individual files.
