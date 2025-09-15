@@ -126,5 +126,29 @@ An image showing the correlation will be displayed. A plot showing the average c
 
 <img width="611" height="452" alt="image" src="https://github.com/user-attachments/assets/3b7c68a4-5f8e-4e4f-88aa-35e9cdaf736a" />
 
+### Distance from Centroid and Density by radius
 
+<img width="331" height="152" alt="image" src="https://github.com/user-attachments/assets/9fe155e5-7f48-4d52-b39b-53941cb9b9a1" />
+
+Select the point-layer and the labels layer containing the spots and the labels of the nuclei. Enter the label of the nucleus on which you want to work. 
+
+#### Distances
+
+Press the ``Distances``-button to calculate the distances of the spots to the centroid of the nucleus. A table with the distances per nucleus will be displayed.
+
+<img width="693" height="263" alt="image" src="https://github.com/user-attachments/assets/f64de317-5c3a-4211-a34e-f0a8b40cd163" />
+
+#### Density
+
+For the selected nucleus, a plot of the density of the spots is displayed. The density is measured in a sphere around the centroid of the nucleus. For the volume the intersection of the nucleus with the sphere is used.
+
+<img width="372" height="417" alt="image" src="https://github.com/user-attachments/assets/81e92a0e-179a-426c-ab59-3e879bcd5cca" />
+
+#### Density X, Density Y, Density Z
+
+The nucleus is oriented parallel to the image axes. The density is measured in a radius around the centroid. The volume is the volume of the intersection of the mask of the nucleus and a Cuboid around the centroid. The cuboid goes from centroid-radius to centroid+radius on the axis (y, z or x) and over the whole mask in the other dimensions.
+
+<img width="450" height="425" alt="image" src="https://github.com/user-attachments/assets/4f417a52-bad8-464f-8336-8e33f7a9329b" />
+<img width="446" height="422" alt="image" src="https://github.com/user-attachments/assets/f6b264c2-0dee-4bd6-8a82-08e77a9f547b" />
+<img width="450" height="425" alt="image" src="https://github.com/user-attachments/assets/b98d8136-1f39-4d5d-af72-b13629e716fa" />
 
